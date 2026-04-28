@@ -1,0 +1,6 @@
+{
+  "name": "Driver Balance",
+  "description": "교류분석(TA)의 5가지 드라이버 행동 유형을 진단하고 마음의 균형을 찾는 심리 도구",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Psychological Assessment", "Data Visualization", "AI Coaching"]
+}
